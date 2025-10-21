@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookHive</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js"></script>
+
+</head>
+<body>
+    <div id="preloader">
+    <div class="loader-wrapper">
+      <div id="loaderCircles">
+        <img src="svg/load1.svg" class="circle" alt="Круг 1">
+        <img src="svg/load2.svg" class="circle hidden" alt="Круг 2">
+        <img src="svg/load3.svg" class="circle hidden" alt="Круг 3">
+        <img src="svg/load4.svg" class="circle hidden" alt="Круг 4">
+      </div>
+    </div>
+  </div>
+    <div class="scroll-dots">
+        <span class="dot" data-target="hero"></span>
+        <span class="dot" data-target="features-section"></span>
+        <span class="dot" data-target="how-it-works"></span>
+        <span class="dot" data-target="contact-section"></span>
+        <span class="dot" data-target="join-section"></span>
+    </div>
+<header class="header">
+  <div class="logo">
+    <img src="img/logo.png" alt="BookHive" />
+    <span class="logo-text">BookHive</span>
+  </div>
+
+<div class="burger" id="burgerMenu">&#9776;</div>
+
+  <nav class="nav" id="nav">
+    <a href="#hero">Главная</a>
+    <a href="#features-section">О нас</a>
+    <a href="#how-it-works">Продукт</a>
+    <a href="#footer">Контакты</a>
+  </nav>
+</header>
+
+<section class="hero section" id="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-left">
+        <h1 class="hero-title">Покупай, обменивайся, вдохновляй!</h1>
+        <div class="hero-box">
+          <h3>Ваш надёжный мир редких изданий <br>и подписанных экземпляров. <br>Только проверенные продавцы, безопасные сделки и возможность обмена.</h3>
+        </div>
+
+        <div class="cta-group">
+          <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=aZmA23BAgIvRyri7-1" class="primary-button">Установить на ПК</a>
+          <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=aZmA23BAgIvRyri7-1" class="appstore-link">Мобильная версия в App Store</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <img src="img/book-stack.png" alt="Книги с вишнями" />
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="features-section section animate-on-scroll" id="features-section">
+  <div class="container">
+    <h2 class="section-title">Почему выбирают нас<span>?</span></h2>
+
+    <div class="features-grid">
+      <div class="feature">
+        <img src="img/pocket.png" alt="" class="icon" />
+        <div>
+          <h3>Проверенные продавцы</h3>
+          <p>Каждый проходит верификацию. <br>Ваша коллекция в надёжных руках!</p>
+        </div>
+      </div>
+      <div class="feature">
+        <img src="img/Group 272.png" alt="" class="icon" />
+        <div>
+          <h3>Обмен без границ</h3>
+          <p>Не только продажа, но и обмен! <br>Без комиссий, с любовью к литературе.</p>
+        </div>
+      </div>
+      <div class="feature">
+        <img src="img/check-circle.png" alt="" class="icon" />
+        <div>
+          <h3>Уникальная коллекция</h3>
+          <p>Ищете первое издание Хемингуэя или винтажный детектив? <br>У нас есть всё.</p>
+        </div>
+      </div>
+      <div class="feature">
+        <img src="img/award.png" alt="" class="icon" />
+        <div>
+          <h3>Безопасность прежде всего</h3>
+          <p>Гарантия, защищённые сделки и проверенные пользователи.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="highlight-box animate-on-scroll">
+      <div class="highlight-item">
+        <img src="img/check-circle.png" alt="" class="icon" />
+        <span>Редкие переводы и иллюстрации</span>
+      </div>
+      <div class="highlight-item">
+        <img src="img/check-circle.png" alt="" class="icon" />
+        <span>Эксклюзивные лоты и тиражи</span>
+      </div>
+      <div class="highlight-item">
+        <img src="img/check-circle.png" alt="" class="icon" />
+        <span>Антикварные издания XIX века</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="how-it-works animate-on-scroll" id="how-it-works">
+  <div class="container">
+    <div class="how-it-works-grid">
+      <div class="how-text">
+        <h2>Как работает наше приложение</h2>
+
+        <div class="step">
+          <h3>Исследуйте</h3>
+          <p>Просматривайте каталог с редкими изданиями.</p>
+        </div>
+
+        <div class="step active">
+          <h3>Связывайтесь с продавцом</h3>
+          <p>Задавайте вопросы через защищенный чат.</p>
+        </div>
+
+        <div class="step">
+          <h3>Совершайте сделку</h3>
+          <p>Оплачивайте через безопасный шлюз <br>или договаривайтесь об обмене.</p>
+        </div>
+
+        <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=aZmA23BAgIvRyri7-1" class="how-link">Пополнить коллекцию</a>
+      </div>
+
+      <div class="how-image">
+        <img src="img/book.png" alt="Иллюстрация как работает приложение">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="contact-section animate-on-scroll" id="contact-section">
+  <div class="container">
+    <h2 class="section-title">Мы всегда на связи!</h2>
+
+    <div class="community-reviews">
+      <h3 class="reviews-title">Отзывы сообщества <span class="arrow">›</span></h3>
+
+      <div class="review-cards animate-on-scroll">
+        <div class="review-card">
+          <img src="img/veronika.jpg" alt="Вероника" class="avatar">
+          <div class="review-content">
+            <div class="review-header">
+              <span class="name">Вероника</span>
+              <span class="location"><img src="img/map-pin.png" alt="" class="icon">Москва</span>
+            </div>
+            <div class="stars">★★★★★</div>
+            <div class="status">Состояние: отличное</div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <img src="img/mark.jpg" alt="Марк" class="avatar">
+          <div class="review-content">
+            <div class="review-header">
+              <span class="name">Марк</span>
+              <span class="location"><img src="img/map-pin.png" alt="" class="icon">Москва</span>
+            </div>
+            <div class="stars">★★★★★</div>
+            <div class="status">Состояние: отличное</div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <img src="img/vlad.jpg" alt="Влад" class="avatar">
+          <div class="review-content">
+            <div class="review-header">
+              <span class="name">Влад</span>
+              <span class="location"><img src="img/map-pin.png" alt="" class="icon">Москва</span>
+            </div>
+            <div class="stars">★★★★★</div>
+            <div class="status">Состояние: отличное</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form animate-on-scroll">
+      <h3 class="form-title">Задайте волнующий вопрос</h3>
+      <form>
+        <div class="form-row">
+          <input type="text" placeholder="Имя" class="input">
+          <input type="tel" placeholder="Телефон" class="input">
+        </div>
+        <div class="form-row">
+          <input type="text" placeholder="Сообщение" class="input full">
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="join-section section-with-lines animate-on-scroll" id="join-section">
+  <div class="container">
+    <h2 class="join-title">Присоединяйтесь!</h2>
+
+    <div class="join-columns">
+      <div class="join-block">
+        <div class="join-item">
+          <img src="img/check-circle.png" alt="check" class="check-icon">
+          <p class="join-text" style="
+    margin-top: 0px;
+    width: 200px;
+">
+            Создайте аккаунт, настройте уведомления <br>и получите доступ<br>
+            к закрытым аукционам.
+          </p>
+        </div>
+      </div>
+
+      <div class="join-block">
+        <div class="join-item">
+          <img src="img/check-circle.png" alt="check" class="check-icon">
+          <p class="join-text" style="
+    margin-top: 0px;
+    width: 200px;
+">
+            Разместите свои книги за 5 минут, пройдите верификацию,<br>
+            найдите аудиторию, которая оценит вас.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="join-actions">
+      <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=aZmA23BAgIvRyri7-1" class="primary-button">Установить на ПК</a>
+      <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=aZmA23BAgIvRyri7-1" class="appstore-link">Мобильная версия в App Store</a>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer" id="footer">
+  <div class="footer-container">
+    <div class="footer-column left">
+      <span>@bookhive</span>
+    </div>
+
+    <div class="footer-column center">
+      <nav class="footer-nav">
+        <a href="#hero">Главная</a>
+        <a href="#about">О нас</a>
+        <a href="#features-section">Продукт</a>
+        <a href="#contact-section">Контакты</a>
+      </nav>
+
+      <div class="social-icons">
+        <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=aZmA23BAgIvRyri7-1" target="_blank" aria-label="Twitter">
+          <img src="img/twitter.png" alt="Twitter">
+        </a>
+        <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=aZmA23BAgIvRyri7-1" target="_blank" aria-label="Instagram">
+          <img src="img/instagram.png" alt="Instagram">
+        </a>
+        <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=aZmA23BAgIvRyri7-1" target="_blank" aria-label="Facebook">
+          <img src="img/facebook.png" alt="Facebook">
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-column right">
+      <span>@bh@yandex.ru</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
