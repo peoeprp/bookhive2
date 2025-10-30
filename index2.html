@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookHive</title>
+  <link rel="stylesheet" href="style2.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- Прелоадер -->
+  <div id="preloader">
+    <div class="loader-wrapper">
+      <div id="loaderCircles">
+        <img src="svg/load1.svg" class="circle" alt="Круг 1">
+        <img src="svg/load2.svg" class="circle hidden" alt="Круг 2">
+        <img src="svg/load3.svg" class="circle hidden" alt="Круг 3">
+        <img src="svg/load4.svg" class="circle hidden" alt="Круг 4">
+      </div>
+    </div>
+  </div>
+
+  <header class="header" style="padding-left: 48px;padding-right: 48px;">
+    <div class="logo">
+      <img src="img/logo.png" alt="BookHive Logo">
+      <span>BookHive</span>
+    </div>
+    <nav class="nav" id="mainNav">
+      <ul>
+        <li><a href="#features-section">о нас</a></li>
+        <li><a href="#reviews">блог</a></li>
+        <li><a href="#footer">контакты</a></li>
+      </ul>
+    </nav>
+
+    <div class="burger" id="burgerMenu">&#9776;</div>
+  </header>
+
+<section class="hero animate-on-scroll">
+  <div class="hero-content" style="border: none;">
+    <div class="hero-text-block">
+      <div class="hero-text-top">
+          <img src="svg/swirl5.svg" alt="" class="hero-swirl-br">
+        <h1>Откройте для себя<br>мир уникальных книг<br>с <span class="highlight">Bookhive!</span></h1>
+    <div class="button-wrapper-left">
+      <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=CYid6IpVxrPQM8Ic-1" class="button">Скачать мобильное приложение</a>
+      <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=CYid6IpVxrPQM8Ic-1" class="appstore-link">ссылка на мобильную версию в App Store</a>
+    </div>
+
+      </div>
+
+      <div class="hero-info-grid">
+        <div class="info-box">
+          <p>Более 50 000 книг нашли новых владельцев благодаря<br>
+            <span class="highlight-small">нашему приложению!</span></p>
+        </div>
+        <div class="info-box">
+          <p>Поиск редких книг стал ещё проще!<br>
+            <span class="highlight-small">95% пользователей</span> находят нужные издания всего за 
+            <span class="highlight-small">несколько минут</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-image" style="padding-top: 5%;">
+      <img src="img/section1.png" alt="секция1" loading="lazy">
+    </div>
+  </div>
+</section>
+
+
+
+<section class="features-section animate-on-scroll" id="features-section">
+  <h2><span>Настройте в</span> <span class="purple">Bookhive</span> всё под себя!</h2>
+  
+  <div class="features-grid">
+
+    <div class="features-left">
+      <div class="feature-item">
+        <img src="img/check-circle.png" alt="Иконка">
+        <div>
+          <h3>Управление объявлениями</h3>
+          <p>Просто публикуйте, редактируйте и отслеживайте свои продажи или обмены. Получайте уведомления при интересе к вашей книге</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <img src="img/check-circle.png" alt="Иконка">
+        <div>
+          <h3>Друзья по интересам</h3>
+          <p>Находите единомышленников: просматривайте <br>профили других пользователей, подписывайтесь, <br>обсуждайте книги в личных сообщениях</p>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="features-image">
+      <img src="img/section2.png" alt="секция2">
+    </div>
+
+    <div class="features-right">
+      <div class="feature-item">
+        <img src="img/check-circle.png" alt="Иконка">
+        <div>
+          <h3>Рекомендации на основе интересов</h3>
+          <p>Bookhive анализирует ваши предпочтения и предлагает книги, которые вам точно понравятся. <br>Чем активнее вы, тем точнее система!</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <img src="img/check-circle.png" alt="Иконка">
+        <div>
+          <h3>Ваши заметки и рецензии</h3>
+          <p>Оставляйте отзывы о книгах, делитесь мыслями и добавляйте персональные заметки — прямо в профиле книги</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="features-button">
+    <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=CYid6IpVxrPQM8Ic-1" class="button">Создать аккаунт в Bookhive</a>
+  </div>
+</section>
+
+
+<section class="you-can animate-on-scroll">
+  <h2>С нами <span class="highlight">Вы можете</span>:</h2>
+
+  <div class="you-can-grid">
+    <div class="you-box">
+      <img src="svg/swirl1.svg" class="swirl swirl-left" alt="">
+      <p>Найти редкий экземпляр, который искали годами!</p>
+    </div>
+    <div class="you-box">
+      <p>Общаться напрямую <br>с продавцами.<br>Задавать вопросы и получать честные ответы!</p>
+    </div>
+    <div class="you-box">
+      <img src="svg/swirl2.svg" class="swirl swirl-right" alt="">
+      <p>Просматривать рейтинги <br>и отзывы, чтобы сделать осознанный выбор</p>
+    </div>
+    <div class="you-box">
+      <p>Разместить своё объявление и продать книги, которые вы больше не читаете</p>
+    </div>
+  </div>
+
+  <div class="you-can-button">
+    <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=CYid6IpVxrPQM8Ic-1" class="button">Перейти к приложению</a>
+  </div>
+</section>
+
+<section class="who-block">
+  <h2 class="who-heading">У нас есть место для <span class="violet">каждого</span>!</h2>
+
+  <div class="who-grid">
+    <div class="who-card">
+      <img src="img/sellers.png" alt="Продавцы">
+      <div class="who-info">
+        <h3><span class="violet">Хотите дать книгам вторую жизнь?</span></h3>
+        <p>Размещайте объявления и находите благодарных читателей</p>
+        <div class="subtitle">продавцы</div>
+      </div>
+    </div>
+
+  <div class="who-card with-swirl">
+    <img src="img/collection.png" alt="Коллекционеры">
+    <div class="who-info">
+      <h3><span class="violet">Охотитесь за редкими изданиями?</span></h3>
+      <p>У нас — удобный поиск и гарантии подлинности</p>
+      <div class="subtitle">коллекционеры</div>
+    </div>
+    <img src="svg/swirl3.svg" class="card-swirl" alt="">
+  </div>
+
+    <div class="who-center-text">
+      <p>Кто может <span class="violet">стать пользователем</span></p>
+    </div>
+
+  <div class="who-card with-swirl">
+    <img src="img/consumption.png" alt="Сторонники осознанного потребления">
+    <div class="who-info">
+      <h3><span class="violet">Экономьте ресурсы<br>и делитесь книгами</span></h3>
+      <p>— осознанный выбор для экологичного образа жизни</p>
+      <div class="subtitle">сторонники осознанного <br>потребления</div>
+    </div>
+    <img src="svg/swirl4.svg" class="card-swirl" alt="">
+  </div>
+
+    <div class="who-card">
+      <img src="img/readers.png" alt="Любители чтения">
+      <div class="who-info">
+        <h3><span class="violet">Читайте, обсуждайте,<br>находите книги по интересам</span></h3>
+        <p>— и всё это в одном сообществе</p>
+        <div class="subtitle">любители чтения</div>
+      </div>
+    </div>
+  </div>
+
+
+</section>
+
+<section class="reviews-section animate-on-scroll" id="reviews">
+  <h2><span class="highlight">Более 80%</span> пользователей довольны использованием!</h2>
+
+  <div class="reviews-grid">
+
+
+    <div class="review-card with-swirl">
+      <img src="img/anna.png" alt="Анна" class="review-avatar">
+      <div class="review-content">
+        <h3>Анна</h3>
+        <div class="stars">★★★★★</div>
+        <p class="review-text">
+          Я постоянно ищу что-то новенькое, <br>и BookHive — это просто находка! Приложение само подбирает книги по моим интересам, а удобные фильтры позволяют найти именно то, что нужно. Однозначно рекомендую всем книголюбам!
+        </p>
+        <button class="expand-btn">...</button>
+      </div>
+      <img src="svg/swirl2.svg" alt="" class="card-swirl">
+    </div>
+
+
+    <div class="review-card">
+      <img src="img/lika.png" alt="Лика" class="review-avatar">
+      <div class="review-content">
+        <h3>Лика</h3>
+        <div class="stars">★★★★★</div>
+        <p class="review-text">
+          Теперь я не только читаю, но и делюсь своими книгами с единомышленниками. Приложение простое и понятное, а самое главное — можно найти новых друзей, обсудить прочитанное, обменяться впечатлениями. Это целое сообщество книголюбов!
+        </p>
+        <button class="expand-btn">...</button>
+      </div>
+    </div>
+
+
+    <div class="review-card with-swirl">
+      <img src="img/jenya.png" alt="Женя" class="review-avatar">
+      <div class="review-content">
+        <h3>Женя</h3>
+        <div class="stars">★★★★★</div>
+        <p class="review-text">
+          Я коллекционирую редкие издания, <br>и BookHive стал для меня настоящим спасением Именно здесь я нашла тот самый экземпляр, который искала несколько лет. Удобный поиск, прямая связь с продавцами и гарантия подлинности — всё на высшем уровне!
+        </p>
+        <button class="expand-btn">...</button>
+      </div>
+      <img src="svg/swirl4.svg" class="card-swirl" alt="">
+    </div>
+
+  </div>
+</section>
+
+<section class="contact-section animate-on-scroll">
+  <h2>Есть идеи или предложения? Напишите <span class="violet">нам</span>!</h2>
+
+  <div class="contact-container">
+    <form class="contact-form">
+      <input type="text" placeholder="Фамилия Имя" required />
+      <div class="row">
+        <input type="tel" placeholder="Телефон" required />
+        <input type="email" placeholder="E-mail" required />
+      </div>
+      <textarea placeholder="Ваше сообщение" required></textarea>
+      <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=CYid6IpVxrPQM8Ic-1" class="submit-button">Отправить</a>
+
+    </form>
+
+    <div class="contact-image">
+      <img src="img/section7.png" alt="Иллюстрация с книгой" />
+    </div>
+  </div>
+</section>
+<section class="community-block">
+  <h2>Присоединяйтесь к <span class="violet">нашему сообществу</span>!</h2>
+
+  <div class="community-box animate-on-scroll">
+
+    <img src="svg/swirl5.svg" class="swirl-lg swirl-top-left" alt="">
+    <img src="svg/swirl5.svg" class="swirl-lg swirl-bottom-right" alt="">
+
+    <ul class="community-list">
+      <li>
+        <img src="img/check-circle.png" alt="check icon" />
+        <p>Обменивайтесь изданиями без границ</p>
+      </li>
+      <li>
+        <img src="img/check-circle.png" alt="check icon" />
+        <p>Расширяйте свои рекомендации и увеличивайте персональную скидку за активность</p>
+      </li>
+      <li>
+        <img src="img/check-circle.png" alt="check icon" />
+        <p>Только проверенные продавцы и безопасная оплата — ваши книги и средства под надёжной защитой</p>
+      </li>
+    </ul>
+
+    <div class="button-wrapper">
+      <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=CYid6IpVxrPQM8Ic-1" class="button">Скачать мобильное приложение</a>
+      <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=CYid6IpVxrPQM8Ic-1" class="appstore-link">ссылка на мобильную версию в App Store</a>
+    </div>
+  </div>
+</section>
+
+
+
+<footer class="footer animate-on-scroll" id="footer">
+  <div class="footer-wrapper">
+    <div class="footer-menu">
+      <a href="#">о нас</a>
+      <a href="#">блог</a>
+      <a href="#">контакты</a>
+    </div>
+
+    <div class="footer-logo-wrapper">
+      <div class="footer-logo" id="footerLogo">
+        <img src="img/logo.png" alt="BookHive Logo" id="logoDefault">
+        <div class="social-icons" id="socialIcons">
+          <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=CYid6IpVxrPQM8Ic-1" target="_blank"><img src="img/instagram.png" alt="Instagram" /></a>
+          <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=CYid6IpVxrPQM8Ic-1" target="_blank"><img src="img/facebook.png" alt="Telegram" /></a>
+          <a href="https://www.figma.com/design/3ogjvSgHflKlBBGgX3G439/web?node-id=0-1&t=CYid6IpVxrPQM8Ic-1" target="_blank"><img src="img/twitter.png" alt="VK" /></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-right">@bookhive</div>
+  </div>
+</footer>
+<script src="script2.js"></script>
+</body>
+
+</html>
